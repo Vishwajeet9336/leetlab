@@ -49,7 +49,7 @@ export default function LoginForm({ onSwitchToSignup }: LoginFormProps) {
 
     toast.success(`Welcome back! Signed in as ${valid.role}.`);
     setIsLoading(false);
-    router.push('/');
+    router.push('/homepage');
   };
 
   const handleAutofill = (email: string, password: string) => {

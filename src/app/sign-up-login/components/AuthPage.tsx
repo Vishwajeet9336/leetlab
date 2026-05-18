@@ -7,6 +7,7 @@ import LoginForm from './LoginForm';
 import SignupForm from './SignupForm';
 import AuthStatPanel from './AuthStatPanel';
 import OnboardingModal from './OnboardingModal';
+import { ArrowLeft } from 'lucide-react';
 
 export default function AuthPage() {
   const [tab, setTab] = useState<'login' | 'signup'>('login');
@@ -24,6 +25,14 @@ export default function AuthPage() {
       {/* Right panel — form */}
       <div className="flex-1 flex flex-col items-center justify-center px-6 py-12 min-h-screen">
         <div className="w-full max-w-md">
+          {/* Back to home */}
+          <div className="mb-6">
+            <Link href="/homepage" className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors">
+              <ArrowLeft size={12} />
+              Back to Home
+            </Link>
+          </div>
+
           {/* Mobile logo */}
           <div className="flex items-center justify-center gap-2 mb-8 lg:hidden">
             <AppLogo size={32} />
