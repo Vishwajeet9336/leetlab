@@ -19,9 +19,11 @@ import {
   Settings,
   BookOpen,
   Zap,
+  Home,
 } from 'lucide-react';
 
 const navItems = [
+  { label: 'Home', href: '/homepage', icon: Home },
   { label: 'Problems', href: '/problems-list', icon: Code2 },
   { label: 'Contests', href: '/problems-list', icon: Trophy },
   { label: 'Leaderboard', href: '/problems-list', icon: BarChart2 },
